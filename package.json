@@ -1,0 +1,10 @@
+{
+  "name": "localservers-whatsapp",
+  "version": "1.0.0",
+  "description": "WhatsApp bot for the LocalServers panel",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js", "setup": "node bot.js --setup" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@whiskeysockets/baileys": "7.0.0-rc14", "pino": "9.9.0" }
+}
